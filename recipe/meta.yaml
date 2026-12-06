@@ -1,5 +1,5 @@
 {% set name = "nexpy" %}
-{% set version = "2.1.0" %}
+{% set version = "2.2.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 7b3c0c168b83737599f5d98d44a79afa9c24fc79b0c6106cf105ae8a607f13c6
+  sha256: 74257cf97fea0d8d5461ede0f397d9cc4445ee59755dc6c92a6600a1d846efd8
 
 build:
   number: 0
